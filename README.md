@@ -14,7 +14,8 @@ py -m venv .venv
 ```
 
 The app opens at http://localhost:8501. The data is included; no API key or separate database is required. Alternatively, upload a CSV or XLSX using the UCI column schema.
-
+## Live URL
+https://pranav-ecommerce-analytics.streamlit.app/
 ## Dashboard pages
 - Executive overview — net revenue, invoices, average order value, identified customers, revenue bridge and top markets.
 - Sales analytics — monthly sales, reversals, invoice volume, country breakdown and day/hour heatmap.
